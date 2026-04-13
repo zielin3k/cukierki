@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fabryka cukierków</title>
+    <link rel="stylesheet" href="styl10.css">
+</head>
+<body>
+    <section id="LG">
+        <a href="zamowienie.html">Zamów cukierki</a>
+    </section>
+    <section id="PG">
+        <a href="index.html"><img src="logotyp.png" alt="Nasze logo"></a>
+    </section>
+    <header>
+        <h1>Strefa zamówien</h1>
+    </header>
+    <main>
+        <section id="lewy">
+            Numer kształtu:
+            <input type="number"> <br>
+            skomponuj swój kolor, podaj RGB <br>
+            R:<input type="number" name="R">
+            G:<input type="number" name="G">
+            B:<input type="number" name="B"><br>
+            <button  type="submit" onclick="zamowienie()">Zamówienie</button>
+            <p>Twoje zamówienie</p>
+            <button>Kolor</button>
+        </section>
+        <section id="prawy">
+            <h2>
+                Nasza oferta
+            </h2>
+            <table>
+                <tr>
+                    <td>Kształty</tr>
+                    <td rowspan="2">Możesz zamówic <br> 
+                    dowolny kolor cukierka</tr>
+                </td>
+                <tr>
+                    <td>
+                        <ol>
+                            <li>cytryna</li>
+                            <li>liść</li>
+                            <li>banan</li>
+                        </ol>
+                    </tr>
+                    <tr></tr>
+                </td>
+            </table>
+        </section>
+    </main>
+    <footer>
+        Autor strony: XXXXXXXXXXX
+    </footer>
+    <script src="skrypt.js"></script>
+</body>
+</html>
